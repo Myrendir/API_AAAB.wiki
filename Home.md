@@ -40,7 +40,6 @@ Add the hosts in the file who corespond.
 127.0.0.1 api-aaab.com
 127.0.0.1 mail.api-aaab.com
 127.0.0.1 db.api-aaab.com
-127.0.0.1 admin.api-aaab.com
 ```
 
 Now this application is already !
